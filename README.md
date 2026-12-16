@@ -34,3 +34,6 @@ The app displays full-slide 1600 × 900 WebP renders from the supplied PowerPoin
 
 ## Chapter III bank (2026-12-16)
 100 questions (C3-Q201–C3-Q300), 25 correct answers per letter. Study summaries are labeled as paraphrases and cite the textbook's printed pages 74–122; 36 original slide references, including previously published slide 162. Added 35 full-slide WebP renders. Corrected question 211 (two-headed analogy attribution), 261 (1919 rights), 273 (unlocated image replaced by grounded situation), 275 (date of interview), and explanation 253 (inconsistent option letters).
+
+## Chapter IV bank (2026-12-16)
+100 supplied questions (301–400), balanced answers, 21 study source topics with 40 original slide images. Corrected the count of Party principles (8) and cadre work requirements (8); replaced unverified image or event attributions with source-grounded questions. Textbook citations use printed pages 123–168.
