@@ -46,3 +46,6 @@ The app displays full-slide 1600 × 900 WebP renders from the supplied PowerPoin
 
 ## Multi-course workspace
 Study Hub now opens to a course library, with the published 600-question TTHCM bank and an empty Python for Data Science / AI course with editable provisional topics. Create any number of local subjects and up to 99 numbered topics per subject. Import question banks independently, including Python code fenced in Markdown or JSON. Each course has its own bank, attempts, bookmarked questions, sessions and active quiz. The v1 single-course state migrates to TTHCM; local storage excludes published question duplicates. Export/restore per-course or whole-workspace JSON backups. New courses and imported data remain local to the device; there is no server account synchronization or code execution. Published content remains shared via Vercel.
+
+## CO3135 study guide
+Nine sessions now follow the supplied Session 01–09 lecture PDFs (520 slide pages). The Vietnamese study guide provides 56 grouped explanations with slide ranges, explanatory examples and common traps. Original PDFs are not republished. The 2025 syllabus lists six formal chapters; newer lecture PDFs provide the nine-session study layout. No Python question bank is published yet. Existing customized or populated local topic lists are preserved.
