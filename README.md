@@ -25,3 +25,6 @@ For a shared bank accessible on every device, publish validated, authorized ques
 
 ## Source excerpts
 Each published Chapter I question links to curated passages in `public/sources.json`. The app displays the relevant textbook paragraphs with printed page references and associated slide text after a response is checked, in exam results, and when reviewing the question bank. The passages are transcribed from the user-provided scans, with typographic normalization and a clearly separated explanatory note. The source PDF and PPTX themselves are not published.
+
+## Original lecture slide images
+The app displays full-slide 1600 × 900 WebP renders from the supplied PowerPoint, numbered from the cover. Clicking the image opens the full-size render in a new tab; the text transcript remains available in a collapsible section. The 18 images in `public/slides` correspond to the current Chapter I source references; the full original deck is not published.
