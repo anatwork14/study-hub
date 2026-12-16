@@ -43,3 +43,6 @@ The app displays full-slide 1600 × 900 WebP renders from the supplied PowerPoin
 
 ## Chapter V bank (2026-12-16)
 100 supplied questions (401–500), balanced answers, 23 source topics, 53 original slide images. Corrected three Mặt trận principles and section III.3; replaced unverified image and quote attribution questions. All six chapters are now complete: 600 questions and 240 slide images.
+
+## Multi-course workspace
+Study Hub now opens to a course library, with the published 600-question TTHCM bank and an empty Python for Data Science / AI course with editable provisional topics. Create any number of local subjects and up to 99 numbered topics per subject. Import question banks independently, including Python code fenced in Markdown or JSON. Each course has its own bank, attempts, bookmarked questions, sessions and active quiz. The v1 single-course state migrates to TTHCM; local storage excludes published question duplicates. Export/restore per-course or whole-workspace JSON backups. New courses and imported data remain local to the device; there is no server account synchronization or code execution. Published content remains shared via Vercel.
