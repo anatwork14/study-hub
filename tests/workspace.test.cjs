@@ -6,3 +6,22 @@ test('local banks, saved markers and attempts isolate colliding IDs',()=>{let st
 test('course creation and public/local bank merge',()=>{let st=memory(),m=W.load(st).meta,c=W.addCourse(m,'Machine Learning',['Basics','Models']);W.metaSave(st,m);assert.ok(W.load(st).meta.courses.some(v=>v.id===c.id));assert.equal(W.merge([{...q}], [{...q,question:'local revision'}])[0].question,'local revision')});
 test('Python course supports chapters above six and fenced code indentation',()=>{let r=C.parse(JSON.stringify([{...q,question:'Python?'}]),8);assert.equal(r.errors.length,0);assert.equal(r.valid[0].chapter,8);let md='### Câu 1\nOutput?\n```python\nfor i in range(2):\n    print(i)\n```\nA. 0\nB. 0 1\nC. 2\nD. 1\nĐáp án: B';let p=C.parse(md,8);assert.equal(p.errors.length,0);assert.match(p.valid[0].question,/\n    print\(i\)/)});
 test('official nine-session guide covers all 520 pages and is available on upgrade',()=>{const g=require('../public/py4dsai-guide.js');assert.equal(g.length,9);assert.equal(g.reduce((a,c)=>a+c.pages,0),520);assert.equal(g.reduce((a,c)=>a+c.sections.length,0),56);g.forEach((c,i)=>{assert.equal(c.id,i+1);assert.equal(c.title,W.defaults[1].chapters[i]);c.sections.forEach(s=>{assert.ok(s.slides);assert.equal(s.paragraphs.length,3)})});const old=['Python cơ bản, kiểu dữ liệu và toán tử','Điều kiện, vòng lặp và hàm','List, tuple, set và dictionary','Comprehension, xử lý chuỗi và tệp','NumPy và tính toán mảng','Pandas và xử lý dữ liệu','Trực quan hóa dữ liệu','Machine Learning & AI cơ bản'];let st=memory({[W.META]:JSON.stringify({version:2,theme:'light',selected:'python-ds-ai',courses:[{id:'python-ds-ai',chapters:old}]})});assert.equal(W.load(st).meta.courses[1].chapters.length,9);W.persist(st,'python-ds-ai',{...W.empty(),bank:[q]});assert.equal(W.load(st).meta.courses[1].chapters.length,8)});
+
+test('published Python bank has nine balanced chapters and complete explanations',()=>{
+ const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'../public');
+ const index=JSON.parse(fs.readFileSync(path.join(root,W.defaults[1].bank)));
+ const questions=index.files.flatMap(f=>JSON.parse(fs.readFileSync(path.join(root,f))).questions).map(C.normalize);
+ assert.equal(questions.length,W.defaults[1].publishedCount);
+ assert.equal(new Set(questions.map(q=>q.id)).size,900);
+ assert.equal(new Set(questions.map(q=>q.question)).size,900);
+ for(let c=1;c<=9;c++){
+   const chapter=questions.filter(q=>q.chapter===c);
+   assert.equal(chapter.length,100);
+   const report=C.audit(chapter);
+   assert.deepEqual(report.answers,[25,25,25,25]);
+   assert.equal(report.source,100);assert.equal(report.explanations,100);
+   assert.ok(chapter.every(q=>q.published&&q.source.includes('Slide')&&q.difficulty));
+ }
+ assert.ok(questions.some(q=>q.question.includes('```python')));
+ assert.ok(questions.some(q=>q.trap));
+});
