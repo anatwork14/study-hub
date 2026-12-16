@@ -28,3 +28,6 @@ Each published Chapter I question links to curated passages in `public/sources.j
 
 ## Original lecture slide images
 The app displays full-slide 1600 × 900 WebP renders from the supplied PowerPoint, numbered from the cover. Clicking the image opens the full-size render in a new tab; the text transcript remains available in a collapsible section. The 18 images in `public/slides` correspond to the current Chapter I source references; the full original deck is not published.
+
+## Chapter II bank (2026-12-16)
+100 additional supplied questions (C2-Q101–C2-Q200), preserving the original global numbering. All answers were originally A; they have been rebalanced to 25 of each letter. Page references use the actual printed page labels (33–71), not the inaccurate ranges in the input. The Chapter II source cards distinguish study syntheses from verbatim quotations and link to 46 original lecture slides, including slide 94 already used in Chapter I. Images rendered from the supplied PPTX are available inline; the new 45 renders are 1280 × 720. Historical ambiguities in questions 176 and 183 were corrected, as well as question 186's unverified attribution.
