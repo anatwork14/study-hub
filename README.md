@@ -31,3 +31,6 @@ The app displays full-slide 1600 × 900 WebP renders from the supplied PowerPoin
 
 ## Chapter II bank (2026-12-16)
 100 additional supplied questions (C2-Q101–C2-Q200), preserving the original global numbering. All answers were originally A; they have been rebalanced to 25 of each letter. Page references use the actual printed page labels (33–71), not the inaccurate ranges in the input. The Chapter II source cards distinguish study syntheses from verbatim quotations and link to 46 original lecture slides, including slide 94 already used in Chapter I. Images rendered from the supplied PPTX are available inline; the new 45 renders are 1280 × 720. Historical ambiguities in questions 176 and 183 were corrected, as well as question 186's unverified attribution.
+
+## Chapter III bank (2026-12-16)
+100 questions (C3-Q201–C3-Q300), 25 correct answers per letter. Study summaries are labeled as paraphrases and cite the textbook's printed pages 74–122; 36 original slide references, including previously published slide 162. Added 35 full-slide WebP renders. Corrected question 211 (two-headed analogy attribution), 261 (1919 rights), 273 (unlocated image replaced by grounded situation), 275 (date of interview), and explanation 253 (inconsistent option letters).
