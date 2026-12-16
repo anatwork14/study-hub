@@ -1,1 +1,21 @@
-# study-hub
+# Study Hub
+
+A Vietnamese, responsive study application for Gemini-generated question banks. Static site, no API keys required.
+
+## Run locally
+```sh
+python3 -m http.server 8000 --directory public
+```
+Open http://localhost:8000. Vercel serves the `public` directory.
+
+## Import
+Open Nhập câu hỏi and choose JSON, Markdown or TXT. JSON is preferred. Use the template or prompt provided in the app. Each question needs a question, four options, and one answer (A–D or 0–3). Optional: chapter, difficulty, topic, explanation, analysis (four strings), source, trap, takeaway, knowledgeIds. IDs should be stable. See the app's template. Markdown supports numbered question headings, A–D options, and “Đáp án: A” on each question, with optional explanations and source.
+
+The initial six questions are illustrative and based on the user's outline. Replace them by importing the actual question bank. Imported content and attempts remain in localStorage on the current browser. Use full backup export and restore to transfer to another device. The site is accessible from anywhere but there is no automatic account sync.
+
+## Test
+```sh
+node --test tests/*.test.cjs
+```
+
+For a shared bank accessible on every device, publish validated, authorized questions in `public/bank.json` using the same schema. Its questions are merged by stable ID with local imports. This GitHub repository is public, so only publish content permitted for public distribution.
