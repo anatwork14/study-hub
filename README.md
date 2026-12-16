@@ -37,3 +37,6 @@ The app displays full-slide 1600 × 900 WebP renders from the supplied PowerPoin
 
 ## Chapter IV bank (2026-12-16)
 100 supplied questions (301–400), balanced answers, 21 study source topics with 40 original slide images. Corrected the count of Party principles (8) and cadre work requirements (8); replaced unverified image or event attributions with source-grounded questions. Textbook citations use printed pages 123–168.
+
+## Chapter VI bank (2026-12-16)
+100 supplied questions (501–600), balanced answers, 25 source topics, 49 original slide images. Corrected a conflation of the political relationship and cultural front; replaced unverified image and event attributions with conceptual questions. Printed textbook pages 205–264. Chapter V remains pending.
