@@ -5,7 +5,7 @@ function boot(){
  function el(k){if(!elements.has(k))elements.set(k,{innerHTML:'',textContent:'',value:'',checked:false,hidden:false,dataset:{},style:{},classList:{toggle(){},contains(){return false},remove(){}},setAttribute(){},addEventListener(){},querySelectorAll(){return []},focus(){},scrollIntoView(){}});return elements.get(k)}
  const doc={body:{dataset:{},classList:{toggle(k,v){if(v)classes.add(k);else classes.delete(k)}}},querySelector:el,addEventListener(){},createElement:()=>el('created')};
  const c=vm.createContext({document:doc,localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)},window:{scrollTo(){}},navigator:{},setTimeout,clearTimeout,setInterval,clearInterval,Date,console,confirm:()=>true,fetch:async()=>({ok:false})});
- for(const f of ['core.js','workspace.js','py4dsai-guide.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+ for(const f of ['core.js','workspace.js','py4dsai-guide.js','math-format.js','math-cache.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
  return {c,run:s=>vm.runInContext(s,c),el};
 }
 test('all core views render with a populated Python bank',()=>{
