@@ -22,3 +22,6 @@ For a shared bank accessible on every device, publish validated, authorized ques
 
 ## Chapter I bank (2026-12-16)
 100 supplied Gemini questions, normalized, with 25 answers per letter. Explanations and source topic locations are provided throughout, with selected specific option analyses and corrected source issues. Difficulty is estimated from each stem. The companion chapter overview is available in the question bank. The 2021 textbook's printed pages and actual PowerPoint slide numbers are cited; source files are not redistributed. The generated bank is public and loaded automatically.
+
+## Source excerpts
+Each published Chapter I question links to curated passages in `public/sources.json`. The app displays the relevant textbook paragraphs with printed page references and associated slide text after a response is checked, in exam results, and when reviewing the question bank. The passages are transcribed from the user-provided scans, with typographic normalization and a clearly separated explanatory note. The source PDF and PPTX themselves are not published.
