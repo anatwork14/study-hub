@@ -19,3 +19,6 @@ node --test tests/*.test.cjs
 ```
 
 For a shared bank accessible on every device, publish validated, authorized questions in `public/bank.json` using the same schema. Its questions are merged by stable ID with local imports. This GitHub repository is public, so only publish content permitted for public distribution.
+
+## Chapter I bank (2026-12-16)
+100 supplied Gemini questions, normalized, with 25 answers per letter. Explanations and source topic locations are provided throughout, with selected specific option analyses and corrected source issues. Difficulty is estimated from each stem. The companion chapter overview is available in the question bank. The 2021 textbook's printed pages and actual PowerPoint slide numbers are cited; source files are not redistributed. The generated bank is public and loaded automatically.
