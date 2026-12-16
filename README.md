@@ -52,3 +52,6 @@ Nine sessions now follow the supplied Session 01–09 lecture PDFs (520 slide pa
 
 ## CO3135 practice bank
 900 generated practice questions (100 per lecture), with balanced answer positions, source-range references to the study guide, conceptual cases and parameterized code/calculation variants. These are original practice items, not official exam questions; the source ranges identify related study-guide topics and are not individually validated quotations. Chapter JSON files are loaded via a manifest. Rebuild deterministically with `python scripts/build_python_bank.py`. Published content is separate from local data.
+
+## Study Hub 3: interface redesign
+Original light/dark learning-workspace design; study-flow patterns informed by Quizlet Learn/Test (feedback vs exam), Khan Academy unit progress, and Moodle question navigation. Course overview uses chapter rows with direct practice/notes actions; quiz has explicit check/skip/next, separate feedback, sticky actions, accessible answer states and question navigator. Bank filters include chapter, difficulty, and study status. Results filter incorrect, blank, correct, and marked answers. Mobile navigation uses a dismissible drawer. Existing storage keys and published question IDs are unchanged.
